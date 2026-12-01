@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acme School Iniciar Sesión</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-subpage="false">
+  <header>
+    <h1>Acme School — Plataforma de Exámenes</h1>
+    <nav>
+      <a href="index.html">Login</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <h2>Iniciar Sesión</h2>
+    <p>Ingresa con tu cuenta de correo y contraseña para acceder a los módulos privados.</p>
+
+    <form id="login-form">
+      <div>
+        <label for="login-email">Correo electrónico:</label>
+        <input type="email" id="login-email" required>
+      </div>
+      <div>
+        <label for="login-password">Contraseña:</label>
+        <input type="password" id="login-password" required>
+      </div>
+      <button type="submit">Ingresar</button>
+    </form>
+
+    <p id="login-error" role="alert"></p>
+
+    <h3>Resolución de Exámenes</h3>
+    <p>Acceso público sin autenticación: <a href="examenes.html">Ir a exámenes disponibles</a>.</p>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+
+</body>
+</html>
